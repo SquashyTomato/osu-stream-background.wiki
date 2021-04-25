@@ -1,4 +1,4 @@
 Welcome to the osu-stream-background wiki!
 
 * [Setting Up](https://github.com/SquashyTomato/osu-stream-background/wiki/Setting-Up)
-* [Setting Up the Browser Source on OBS](https://github.com/SquashyTomato/osu-stream-background/wiki/Setting-up-the-Browser-Source-on-OBS)
+* [Setting Up the Browser Source on OBS](https://github.com/SquashyTomato/osu-stream-background/wiki/Setting-Up-the-Browser-Source-on-OBS)
