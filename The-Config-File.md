@@ -22,6 +22,7 @@ File contents with default values:
     "operation": {
         "prefix": "!",
         "enableQueue": 0,
+        "requestTimeout": 300,
         "webSettings": 1
     }
 }
@@ -45,4 +46,5 @@ File contents with default values:
 ### Operation
 * `prefix` - The prefix the Bot will use in Twitch chat
 * `enableQueue` - Toggle the request queue
+* `requestTimeout` - The amount of time (in seconds) until a request in the queue gets automatically removed.
 * `webSettings` - Toggle access to the web panel (except `/output`)
